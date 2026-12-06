@@ -17,5 +17,9 @@
   "type": "commonjs",
   "dependencies": {
     "dotenv": "^18.0.10"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "typescript": "^7.0.2"
   }
 }
