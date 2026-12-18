@@ -2,16 +2,16 @@
 import { BasePage } from './BasePage.js';
 
 export class LoginPage extends BasePage {
-  constructor(page) {
-    super(page, '/admin/authentication');
+  constructor() {
+    super('/admin/authentication');
     this.emailLabel = 'Email Address';
     this.passwordLabel = 'Password';
     this.loginButtonName = 'Login';
   }
 
-  login(email, password) {
-    this.page.fill(this.emailLabel, email);
-    this.page.fill(this.passwordLabel, password);
-    this.page.click(this.loginButtonName);
+  login(email) {
+    console.log(`Điền "${email}" vào ô ${this.emailLabel}`);
+    console.log(`Điền mật khẩu vào ô ${this.passwordLabel}`);
+    console.log(`Bấm nút ${this.loginButtonName}`);
   }
 }
