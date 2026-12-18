@@ -20,8 +20,8 @@ File `package.json` trong thư mục chỉ có `{ "type": "module" }` để dùn
 | 2 | `01-loi-luc-chay.js`, `02-loi-truoc-khi-chay.ts` (**cố ý lỗi**: gõ nhầm `roel`) | Cùng một lỗi: JavaScript báo lúc chạy, `tsc` báo trước khi chạy |
 | 3 | `03`, `04`, `05` (mỗi file có khối **Dòng lỗi cố ý** ở cuối), `06` (**cố ý lỗi** khi chạy: `any`) | Kiểu cho biến, mảng, Object, hàm; `any` |
 | 4 | `07`, `08` (có khối **Dòng lỗi cố ý**) | `type`, `interface`, `readonly` |
-| 5 | `09` (có khối **Dòng lỗi cố ý**), `10`, `11` (**cố ý lỗi**: field đọc `this.page`) | `public`/`private`/`readonly`, constructor viết gọn, bẫy field |
-| 6 | `types.ts`, `utils/url.ts`, `utils/fake-page.ts`, `pages/BasePage.ts`, `pages/LoginPage.ts`, `crm-login.ts` | Thực hành: chuyển `BasePage`, `LoginPage` sang TypeScript |
+| 5 | `09` (có khối **Dòng lỗi cố ý**), `10`, `11` (**cố ý lỗi**: field đọc `this.user` của constructor viết gọn) | `public`/`private`/`readonly`, constructor viết gọn, bẫy field |
+| 6 | `types.ts`, `utils/url.ts`, `utils/delay.ts`, `pages/BasePage.ts`, `pages/LoginPage.ts`, `crm-login.ts` | Thực hành: chuyển `BasePage`, `LoginPage` sang TypeScript |
 | 9 | `bt3-duyet-code.ts` | Đề bài tập 3: `tsc` **không** báo gì nhưng chạy thì lỗi (4 chỗ tắt kiểm tra kiểu) |
 
 Vì các file `02` đến `11` cố ý giữ lỗi để dạy, `npx tsc --noEmit` trên repo này in đúng 16 lỗi như trong bài (`02`: 1, `03`: 2, `04`: 3, `05`: 3, `07`: 2, `08`: 2, `09`: 2, `11`: 1). Học viên làm theo bài thì xoá khối lỗi sau khi xem.

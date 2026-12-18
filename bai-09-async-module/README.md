@@ -9,7 +9,7 @@ File `package.json` trong thư mục này chỉ có `{ "type": "module" }`: mọ
 | 1 | `01`, `02`, `03` | Bất đồng bộ, Promise, `.then`/`.catch` |
 | 2 | `04`, `05` (**cố ý sai**: quên `await`), `06` (**cố ý lỗi**: `await` ngoài hàm `async`), `07` (gọi `fetch` thật tới CRM demo) | `async`/`await` |
 | 3 | `08`, `09` (**cố ý sai**: `forEach` không chờ), `10` | `for...of`, `forEach`, `Promise.all` |
-| 4 | `package.json`, `utils/url.js`, `utils/delay.js`, `utils/fakePage.js`, `pages/BasePage.js`, `11`, `12`, `13` (**cố ý lỗi**: thiếu đuôi `.js`), `14` (**cố ý lỗi**: nhầm `{ }`) | Named/default export và import |
+| 4 | `package.json`, `utils/url.js`, `utils/delay.js`, `pages/BasePage.js` (method `async`: `delay` rồi `console.log`), `11`, `12`, `13` (**cố ý lỗi**: thiếu đuôi `.js`), `14` (**cố ý lỗi**: nhầm `{ }`) | Named/default export và import |
 | 5 | `15`, `16` (**cố ý lỗi** ở dòng cuối), `17`, `18`, `19` (**cố ý lỗi** ở lần thử cuối) | `try...catch...finally`, `throw new Error()`, nuốt lỗi, thử lại |
 | 6 | `pages/LoginPage.js`, `utils/checkLoginPage.js`, `crm-login-flow.js` | Thực hành tổng hợp (bước 1 gọi `fetch` thật tới CRM demo) |
 | 9 | `bt2-duyet-code.js` | Đề bài tập 2, **cố ý lỗi** (6 chỗ) |

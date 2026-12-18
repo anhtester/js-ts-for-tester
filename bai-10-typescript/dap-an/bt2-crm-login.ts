@@ -1,5 +1,4 @@
 import LoginPage from './bt2-LoginPage.ts';
-import { createFakePage } from '../utils/fake-page.ts';
 import type { LoginData } from './bt2-types.ts';
 
 const loginData: LoginData = {
@@ -7,7 +6,7 @@ const loginData: LoginData = {
   password: process.env.ADMIN_PASSWORD ?? '',
 };
 
-const loginPage = new LoginPage(createFakePage());
+const loginPage = new LoginPage();
 
 console.log('--- Không ghi nhớ đăng nhập ---');
 await loginPage.open();

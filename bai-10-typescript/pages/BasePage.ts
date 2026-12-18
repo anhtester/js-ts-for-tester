@@ -1,20 +1,20 @@
-import type { FakePage } from '../types.ts';
 import { buildUrl } from '../utils/url.ts';
+import { delay } from '../utils/delay.ts';
 
 export default class BasePage {
-  protected readonly page: FakePage;
-  protected readonly path: string;
+  protected readonly url: string;
 
-  constructor(page: FakePage, path: string) {
-    this.page = page;
-    this.path = path;
+  constructor(path: string) {
+    this.url = buildUrl(path);
   }
 
   async open(): Promise<void> {
-    await this.page.goto(buildUrl(this.path));
+    await delay(100);
+    console.log(`Mở trang ${this.url}`);
   }
 
   async getTitle(): Promise<string> {
-    return this.page.title();
+    await delay(100);
+    return 'Perfex CRM | Anh Tester Demo - Login';
   }
 }

@@ -1,5 +1,4 @@
 import LoginPage from './pages/LoginPage.js';
-import { fakePage } from './utils/fakePage.js';
 import { buildUrl, EXPECTED_TITLE } from './utils/url.js';
 import { checkLoginPage } from './utils/checkLoginPage.js';
 
@@ -10,10 +9,10 @@ try {
   const result = await checkLoginPage(loginUrl, EXPECTED_TITLE);
   console.log(result);
 
-  console.log('===== 2. Chạy luồng đăng nhập với fakePage =====');
-  const loginPage = new LoginPage(fakePage);
+  console.log('===== 2. Chạy luồng đăng nhập (method in ra việc sẽ làm) =====');
+  const loginPage = new LoginPage();
   await loginPage.open();
-  await loginPage.login(process.env.ADMIN_EMAIL ?? 'admin@example.com');
+  await loginPage.login('admin@example.com');
   console.log('Tiêu đề:', await loginPage.getTitle());
 
   console.log('KẾT QUẢ: PASS');

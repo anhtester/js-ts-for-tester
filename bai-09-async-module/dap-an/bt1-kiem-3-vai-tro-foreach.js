@@ -1,5 +1,4 @@
 import BasePage from '../pages/BasePage.js';
-import { fakePage } from '../utils/fakePage.js';
 
 const users = [
   { email: 'admin@example.com', role: 'admin', loginPath: '/admin/authentication' },
@@ -9,7 +8,7 @@ const users = [
 
 // forEach: KHÔNG chờ. "Xong tất cả" in ra đầu tiên, 3 lần mở trang chạy cùng lúc
 users.forEach(async (user) => {
-  const page = new BasePage(fakePage, user.loginPath);
+  const page = new BasePage(user.loginPath);
   await page.open();
   const title = await page.getTitle();
   console.log(`${user.role}: ${title}`);

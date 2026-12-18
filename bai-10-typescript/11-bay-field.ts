@@ -1,16 +1,10 @@
-interface FakePage {
-  getByRole(role: string, options: { name: string }): string;
-}
-
-const fakePage: FakePage = {
-  getByRole: (role, options) => `locator ${role} "${options.name}"`,
-};
+type User = { email: string; role: string };
 
 class LoginPage {
-  // Field đọc this.page ngay tại chỗ khai báo
-  readonly loginButton = this.page.getByRole('button', { name: 'Login' });
+  // Field đọc this.user ngay tại chỗ khai báo
+  readonly emailText = this.user.email;
 
-  constructor(private readonly page: FakePage) {}
+  constructor(private readonly user: User) {}
 }
 
-console.log(new LoginPage(fakePage).loginButton);
+console.log(new LoginPage({ email: 'admin@example.com', role: 'admin' }).emailText);

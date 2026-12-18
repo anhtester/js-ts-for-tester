@@ -1,5 +1,4 @@
 import LoginPage from './pages/LoginPage.ts';
-import { createFakePage } from './utils/fake-page.ts';
 import type { LoginData, User } from './types.ts';
 
 const users: User[] = [
@@ -19,7 +18,7 @@ const loginData: LoginData = {
   password: process.env.ADMIN_PASSWORD ?? '',
 };
 
-const loginPage = new LoginPage(createFakePage());
+const loginPage = new LoginPage();
 await loginPage.open();
 
 const title: string = await loginPage.getTitle();
