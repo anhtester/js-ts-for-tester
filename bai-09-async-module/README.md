@@ -6,8 +6,8 @@ File `package.json` trong thư mục này chỉ có `{ "type": "module" }`: mọ
 
 | Phần | File | Nội dung |
 |---|---|---|
-| 1 | `01a` (chưa có `async`/`await`), `01b` (**cố ý sai**: quên `await`), `01c` (**cố ý lỗi**: quên `async`), `01d` (viết đúng) | Cùng một việc chạy 4 lần để so thứ tự in; Promise giống mã đơn đặt đồ ăn |
-| 2 | (đọc code, không có file) | Áp dụng vào Playwright, chỗ nào cần `await` |
+| 1 | `01a` (chưa có `async`/`await`), `01b` (**cố ý sai**: quên `await`), `01c` (**cố ý lỗi**: quên `async`), `01d` (viết đúng), `01e` | Cùng một việc chạy 4 lần để so thứ tự in; ý nghĩa `async`/`await`; Promise giống mã đơn đặt đồ ăn; hàm thường và hàm `async` |
+| 2 | `01f-kieu-promise.ts` (Node.js 24 chạy thẳng file `.ts`) | Áp dụng vào Playwright, chỗ nào cần `await`; đọc kiểu `Promise<...>`, không bắt buộc ghi |
 | 3 | `02` (**cố ý sai**: quên `await`), `03` | Quên `await`; `for...of` thay cho `forEach` |
 | 4 | `package.json`, `utils/url.js`, `utils/delay.js`, `pages/DashboardPage.js`, `04`, `05`, `06` (**cố ý lỗi**: thiếu đuôi `.js`), `07` (**cố ý lỗi**: nhầm `{ }`) | `export`/`import`; có chữ `default` thì import không cần `{ }` |
 | 5 | `08`, `09` (**cố ý lỗi** ở dòng cuối), `10` (`fetch` tới trang không tồn tại), `11`, `12` (**cố ý lỗi** ở lần thử cuối) | `try...catch...finally`, `throw new Error()`, nuốt lỗi, thử lại |
