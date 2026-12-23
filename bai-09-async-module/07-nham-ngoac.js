@@ -1,4 +1,4 @@
-// SAI: BasePage là default export nhưng lại import có { }
-import { BasePage } from './pages/BasePage.js';
+// SAI: DashboardPage viết bằng export default nhưng lại import có { }
+import { DashboardPage } from './pages/DashboardPage.js';
 
-console.log(BasePage);
+console.log(DashboardPage);

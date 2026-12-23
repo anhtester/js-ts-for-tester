@@ -1,4 +1,4 @@
-// Named export: đặt chữ export trước thứ muốn cho file khác dùng
+// Có chữ export: file khác dùng được
 export const BASE_URL = process.env.BASE_URL ?? 'https://crm.anhtester.com';
 export const EXPECTED_TITLE = 'CRM - Anh Tester Demo - Login';
 

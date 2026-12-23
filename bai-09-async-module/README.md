@@ -6,12 +6,12 @@ File `package.json` trong thư mục này chỉ có `{ "type": "module" }`: mọ
 
 | Phần | File | Nội dung |
 |---|---|---|
-| 1 | `01` | `async`/`await`: hai câu cần nhớ |
+| 1 | `01` | `async`/`await`: hai câu cần nhớ; Promise giống mã đơn đặt đồ ăn |
 | 2 | (đọc code, không có file) | Áp dụng vào Playwright, chỗ nào cần `await` |
 | 3 | `02` (**cố ý sai**: quên `await`), `03` | Quên `await`; `for...of` thay cho `forEach` |
-| 4 | `package.json`, `utils/url.js`, `utils/delay.js`, `pages/BasePage.js` (method `async`: `delay` rồi `console.log`), `04`, `05`, `06` (**cố ý lỗi**: thiếu đuôi `.js`), `07` (**cố ý lỗi**: nhầm `{ }`) | Named/default export và import |
+| 4 | `package.json`, `utils/url.js`, `utils/delay.js`, `pages/DashboardPage.js`, `04`, `05`, `06` (**cố ý lỗi**: thiếu đuôi `.js`), `07` (**cố ý lỗi**: nhầm `{ }`) | `export`/`import`; có chữ `default` thì import không cần `{ }` |
 | 5 | `08`, `09` (**cố ý lỗi** ở dòng cuối), `10` (`fetch` tới trang không tồn tại), `11`, `12` (**cố ý lỗi** ở lần thử cuối) | `try...catch...finally`, `throw new Error()`, nuốt lỗi, thử lại |
-| 6 | `pages/LoginPage.js`, `utils/checkLoginPage.js`, `crm-login-flow.js` | Thực hành tổng hợp (bước 1 gọi `fetch` thật tới CRM demo) |
+| 6 | `pages/BasePage.js`, `pages/LoginPage.js`, `utils/checkLoginPage.js`, `crm-login-flow.js` | Thực hành tổng hợp (bước 1 gọi `fetch` thật tới CRM demo) |
 | 9 | `bt2-duyet-code.js` | Đề bài tập 2, **cố ý lỗi** (6 chỗ) |
 
 `10`, `crm-login-flow.js` cần mạng. CRM đổi tiêu đề trang thì sửa `EXPECTED_TITLE` trong `utils/url.js`. Không dùng `fetch` để gửi form đăng nhập hay mật khẩu lên CRM demo.

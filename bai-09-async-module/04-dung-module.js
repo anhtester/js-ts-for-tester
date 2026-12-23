@@ -1,4 +1,4 @@
-// Named import: tên trong { } phải đúng tên đã export, đường dẫn có đuôi .js
+// Tên trong { } phải đúng tên đã export, đường dẫn có đuôi .js
 import { BASE_URL, buildUrl } from './utils/url.js';
 import { delay } from './utils/delay.js';
 
