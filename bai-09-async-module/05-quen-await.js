@@ -2,11 +2,11 @@ function delay(ms) {
   return new Promise((resolve) => setTimeout(resolve, ms));
 }
 
-const expectedTitle = 'Perfex CRM | Anh Tester Demo - Login';
+const expectedTitle = 'CRM - Anh Tester Demo - Login';
 
 async function getTitle() {
   await delay(500);
-  return 'Perfex CRM | Anh Tester Demo - Login';
+  return 'CRM - Anh Tester Demo - Login';
 }
 
 async function main() {
