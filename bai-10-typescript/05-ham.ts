@@ -11,10 +11,9 @@ function logStep(message: string): void {
   console.log(`[STEP] ${message}`);
 }
 
-// Hàm async luôn trả về Promise. Promise<string>: khi xong sẽ cho ra một string
+// Hàm async: kiểu của kết quả nằm trong Promise<...>, như bài trước
 async function getTitle(): Promise<string> {
-  await new Promise((resolve) => setTimeout(resolve, 200));
-  return 'Perfex CRM | Anh Tester Demo - Login';
+  return 'CRM - Anh Tester Demo - Login';
 }
 
 logStep(buildUrl('/admin/authentication'));

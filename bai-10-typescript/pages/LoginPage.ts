@@ -15,11 +15,11 @@ export default class LoginPage extends BasePage {
   }
 
   async login(data: LoginData): Promise<void> {
-    await delay(100);
+    await delay(300);
     console.log(`Điền "${data.email}" vào ô ${this.emailLabel}`);
-    await delay(100);
+    await delay(300);
     console.log(`Điền mật khẩu vào ô ${this.passwordLabel}`);
-    await delay(100);
+    await delay(300);
     console.log(`Bấm nút ${this.loginButtonName}`);
   }
 }
